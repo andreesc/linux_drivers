@@ -1,0 +1,4 @@
+# Kbuild output and Clang tooling files
+build/
+.cache/
+compile_commands.json
